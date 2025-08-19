@@ -1,0 +1,4 @@
+id,name,category_id,price,available
+1,Espresso,1,80.0,True
+2,Iced Latte,1,120.0,True
+3,Veg Sandwich,2,90.0,True
